@@ -123,3 +123,11 @@ footer{gap:12px;flex-wrap:wrap}
  #profil .profile-main p{font-size:.9rem;line-height:1.85}
  #profil .profile-lead{font-size:.96rem}
 }
+
+
+/* Certifications : reprendre explicitement les cartes du parcours académique */
+#certifications .cert-timeline{border-left:2px solid #168bff;margin:0 0 0 8px;padding:0 0 0 22px;}
+#certifications .cert-timeline>.cert-item{position:relative;display:block;margin:0 0 12px;padding:16px 20px;background:linear-gradient(145deg,#13243a,#0c1524);border:1px solid #2b4563;border-radius:12px;box-shadow:0 12px 28px rgba(0,0,0,.18);}
+#certifications .cert-timeline>.cert-item:before{content:'';position:absolute;left:-30px;top:24px;width:12px;height:12px;border-radius:50%;background:#72f0dc;box-shadow:0 0 14px #72f0dc;}
+#certifications .cert-timeline>.cert-item h3{margin:8px 0 4px;font-size:1rem;}
+#certifications .cert-timeline>.cert-item p{margin:0;color:#a7b6ca;font-size:.88rem;}
