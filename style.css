@@ -50,3 +50,36 @@ footer{gap:12px;flex-wrap:wrap}
 .gallery-card h3{margin:8px 0;font-size:1.1rem}
 .gallery-card p{margin:0;color:var(--muted);font-size:.86rem}
 @media(max-width:650px){.gallery-grid{grid-template-columns:1fr}.gallery-card figcaption{padding:17px}}
+
+
+/* Images de fond des cartes projets */
+.project-art{
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  text-shadow:0 3px 14px rgba(0,0,0,.9);
+  position:relative;
+  isolation:isolate;
+}
+.project-art:before{
+  inset:0;
+  width:auto;
+  height:auto;
+  right:0;
+  top:0;
+  border:0;
+  border-radius:0;
+  background:linear-gradient(90deg,rgba(4,12,24,.82),rgba(4,12,24,.34)),linear-gradient(0deg,rgba(4,12,24,.5),transparent 75%);
+  z-index:-1;
+}
+.project-art:after{display:none}
+.art-one{
+  background-image:linear-gradient(120deg,rgba(5,16,31,.34),rgba(5,16,31,.18)),url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1400&q=85');
+}
+.art-two{
+  background-image:linear-gradient(120deg,rgba(5,16,31,.42),rgba(5,16,31,.2)),url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1400&q=85');
+}
+.art-three{
+  background-image:linear-gradient(120deg,rgba(5,16,31,.4),rgba(5,16,31,.18)),url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=85');
+}
+@media(max-width:580px){.project-art{height:145px}}
