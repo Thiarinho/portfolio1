@@ -1,17 +1,26 @@
 # Portfolio — Thierno Ismaila Mané
 
-Site statique responsive en français. Le contenu professionnel (formation, certifications, expérience, compétences et coordonnées) est repris du CV fourni par Thierno.
+Portfolio professionnel statique et responsive, rédigé en français.
+
+## Contenu
+- Présentation et profil professionnel
+- Compétences en systèmes, réseaux, supervision, sécurité et support
+- Projets techniques Zabbix et laboratoire SOC
+- Expériences professionnelles, formations et certifications
+- Coordonnées et liens professionnels
+- CV PDF téléchargeable
 
 ## Fichiers
 - `index.html` : page principale
-- `style.css` : styles responsive
+- `style.css` : styles et mise en page responsive
 - `CV-Thierno-Ismaila-Mane.pdf` : CV téléchargeable
-- `assets/infrastructure-reseau.jpg` : illustration d'infrastructure réseau
+- `assets/infrastructure-reseau.jpg` : visuel d'infrastructure réseau
 
-## Prévisualisation
+## Prévisualisation locale
 Ouvrir `index.html` dans un navigateur.
 
-## Publication GitHub Pages
-Créer un dépôt public nommé `portfolio` sur le compte `thiarinho`, téléverser le contenu de ce dossier à la racine, puis activer **Settings → Pages → Deploy from a branch → main → /(root)**.
+## Publication
+Le site est hébergé avec GitHub Pages depuis la branche `main`, dossier racine.
 
-Profil GitHub : https://github.com/thiarinho
+Adresse du dépôt : https://github.com/Thiarinho/portfolio1  
+Profil GitHub : https://github.com/Thiarinho
