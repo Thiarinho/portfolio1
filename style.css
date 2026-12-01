@@ -131,3 +131,19 @@ footer{gap:12px;flex-wrap:wrap}
 #certifications .cert-timeline>.cert-item:before{content:'';position:absolute;left:-30px;top:24px;width:12px;height:12px;border-radius:50%;background:#72f0dc;box-shadow:0 0 14px #72f0dc;}
 #certifications .cert-timeline>.cert-item h3{margin:8px 0 4px;font-size:1rem;}
 #certifications .cert-timeline>.cert-item p{margin:0;color:#a7b6ca;font-size:.88rem;}
+
+
+/* Mise en page harmonisée : parcours académique et certifications */
+#parcours.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:34px;}
+#parcours.split>div{min-width:0;}
+#parcours.split>div> .eyebrow{margin:0 0 8px;}
+#parcours.split>div>h2{min-height:2.4em;margin:8px 0 22px;font-size:clamp(1.65rem,2.5vw,2.15rem);letter-spacing:-1px;}
+#parcours .timeline{margin-top:0;}
+#parcours .timeline>div{min-height:104px;padding:16px 18px;margin-bottom:14px;border-radius:12px;}
+#parcours .timeline h3{line-height:1.4;margin:7px 0 5px;}
+#parcours .timeline p{line-height:1.55;}
+#parcours #certifications .cert-timeline>.cert-item{min-height:104px;}
+@media(max-width:850px){
+  #parcours.split{grid-template-columns:1fr;gap:34px;}
+  #parcours.split>div>h2{min-height:0;}
+}
