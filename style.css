@@ -83,3 +83,20 @@ footer{gap:12px;flex-wrap:wrap}
   background-image:linear-gradient(120deg,rgba(5,16,31,.4),rgba(5,16,31,.18)),url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=85');
 }
 @media(max-width:580px){.project-art{height:145px}}
+
+
+/* Section À propos : présentation professionnelle et hiérarchisée */
+.profile-lead{max-width:850px;margin:-8px 0 28px;color:#c2d5e9;font-size:1.08rem;line-height:1.8}
+.profile-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.85fr);gap:18px;align-items:stretch}
+.profile-main,.profile-side{border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,rgba(19,36,58,.96),rgba(10,21,36,.96));box-shadow:0 18px 42px rgba(0,0,0,.16)}
+.profile-main{padding:30px 32px}
+.profile-kicker{display:inline-block;margin-bottom:12px;color:var(--cyan);font:500 .68rem 'DM Mono',monospace;letter-spacing:1.8px}
+.profile-main p{margin:0 0 16px;color:#b3c3d6;font-size:.92rem;line-height:1.9}
+.profile-main p:last-child{margin-bottom:0}
+.profile-side{padding:12px 22px;display:flex;flex-direction:column;justify-content:center}
+.profile-fact{display:flex;gap:15px;align-items:flex-start;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.09)}
+.profile-fact:last-child{border-bottom:0}
+.profile-number{flex:0 0 34px;height:34px;display:grid;place-items:center;border:1px solid #3b607e;border-radius:9px;color:var(--cyan);font:500 .75rem 'DM Mono',monospace}
+.profile-fact h3{margin:1px 0 5px;font-size:.94rem}
+.profile-fact p{margin:0;color:var(--muted);font-size:.8rem;line-height:1.6}
+@media(max-width:760px){.profile-layout{grid-template-columns:1fr}.profile-main{padding:24px 21px}.profile-side{padding:8px 20px}.profile-lead{font-size:1rem}}
